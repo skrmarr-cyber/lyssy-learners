@@ -1,6 +1,199 @@
-<DOCTYPE html>
-html
-<html>
-head
+<!DOCTYPE html>
+<html lang="en-AU">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Lyssy Learners is a friendly home screen for Australian learner drivers. Tips, test mistakes, videos, hours, and official apps — coming soon.">
+  <meta name="theme-color" content="#F4A6C1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Lyssy Drive">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Lyssy Learners</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./app.css">
+</head>
 <body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <div>
+          <p class="brand-kicker">Lyssy Learners</p>
+          <p class="brand-sub">Australian learner drivers</p>
+        </div>
+      </div>
+      <button type="button" class="state-chip" id="state-chip" aria-label="Change state or territory">QLD</button>
+    </header>
+
+    <main>
+      <section class="screen is-active" id="screen-home" data-screen="home" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="car-wrap" aria-hidden="true">
+            <svg class="car" viewBox="0 0 220 108" role="img">
+              <ellipse class="car-shadow" cx="110" cy="96" rx="78" ry="7"></ellipse>
+              <path class="car-body" d="M28 68c2-16 12-26 28-30l22-16c10-8 28-12 48-8l28 12c16 6 30 16 36 30l4 12c1 8-4 14-12 14H38c-8 0-12-6-10-14z"></path>
+              <path class="car-cabin" d="M78 38c8-7 22-10 38-7l24 11c6 3 10 8 12 14H70c2-7 5-13 8-18z"></path>
+              <path class="car-window" d="M86 40c6-5 16-7 28-5l16 8c3 2 6 5 7 9H80c1-5 3-9 6-12z"></path>
+              <rect class="car-plate" x="96" y="62" width="28" height="16" rx="3"></rect>
+              <text class="car-plate-text" x="110" y="74" text-anchor="middle">L</text>
+              <circle class="car-light" cx="186" cy="64" r="4.5"></circle>
+              <circle class="car-wheel" cx="68" cy="82" r="14"></circle>
+              <circle class="car-hub" cx="68" cy="82" r="6"></circle>
+              <circle class="car-wheel" cx="158" cy="82" r="14"></circle>
+              <circle class="car-hub" cx="158" cy="82" r="6"></circle>
+              <path class="car-smile" d="M100 54c4 4 16 4 20 0" fill="none"></path>
+            </svg>
+          </div>
+          <p class="eyebrow">Your pocket co-pilot</p>
+          <h1 id="home-title">Hey, <span id="greeting-name">Alyssa</span></h1>
+          <p class="lede">A calm, friendly guide for Australian learner drivers. Pick a section and we’ll fill it in soon.</p>
+        </div>
+
+        <nav class="section-list" aria-label="App sections">
+          <a class="section-btn" href="#tips">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.2 4.6L19 8.2l-3.5 3.4.8 4.9L12 14.8 7.7 16.5l.8-4.9L5 8.2l4.8-.6L12 3z"/></svg>
+            </span>
+            <span class="section-copy">
+              <span class="section-title">Top 10 Tips from Real Instructors</span>
+              <span class="section-hint">The stuff instructors wish every learner knew</span>
+            </span>
+          </a>
+          <a class="section-btn" href="#mistakes">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 4v6m0 4h.01"/></svg>
+            </span>
+            <span class="section-copy">
+              <span class="section-title">Most-Failed Test Mistakes</span>
+              <span class="section-hint">The slips that catch people on test day</span>
+            </span>
+          </a>
+          <a class="section-btn" href="#videos">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>
+            </span>
+            <span class="section-copy">
+              <span class="section-title">Videos</span>
+              <span class="section-hint">Short clips you can watch before a drive</span>
+            </span>
+          </a>
+          <a class="section-btn" href="#hours">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>
+            </span>
+            <span class="section-copy">
+              <span class="section-title">My Hours</span>
+              <span class="section-hint">A simple tracker for your practice hours</span>
+            </span>
+          </a>
+          <a class="section-btn" href="#apps">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+            </span>
+            <span class="section-copy">
+              <span class="section-title">Licence &amp; Logbook Apps</span>
+              <span class="section-hint">Official apps for your state or territory</span>
+            </span>
+          </a>
+        </nav>
+
+        <section class="personalise" id="personalise" aria-labelledby="personalise-title">
+          <h2 id="personalise-title">Make it yours</h2>
+          <p class="personalise-copy">Saved on this phone. A friend can put their own name too.</p>
+
+          <label class="field" for="name-input">
+            <span>Your name</span>
+            <input id="name-input" name="name" type="text" maxlength="24" autocomplete="given-name" placeholder="Alyssa">
+          </label>
+
+          <label class="field" for="state-select">
+            <span>State or territory</span>
+            <select id="state-select" name="state">
+              <option value="QLD">QLD — Queensland</option>
+              <option value="NSW">NSW — New South Wales</option>
+              <option value="VIC">VIC — Victoria</option>
+              <option value="SA">SA — South Australia</option>
+              <option value="WA">WA — Western Australia</option>
+              <option value="TAS">TAS — Tasmania</option>
+              <option value="NT">NT — Northern Territory</option>
+              <option value="ACT">ACT — Australian Capital Territory</option>
+            </select>
+          </label>
+
+          <fieldset class="theme-field">
+            <legend>Colour theme</legend>
+            <div class="theme-row" role="radiogroup" aria-label="Colour theme">
+              <button type="button" class="theme-swatch" data-theme="pink" aria-pressed="true">
+                <span class="swatch pink" aria-hidden="true"></span>
+                Pink
+              </button>
+              <button type="button" class="theme-swatch" data-theme="blue" aria-pressed="false">
+                <span class="swatch blue" aria-hidden="true"></span>
+                Blue
+              </button>
+              <button type="button" class="theme-swatch" data-theme="mint" aria-pressed="false">
+                <span class="swatch mint" aria-hidden="true"></span>
+                Mint
+              </button>
+            </div>
+          </fieldset>
+        </section>
+      </section>
+
+      <section class="screen placeholder" id="screen-tips" data-screen="tips" hidden aria-labelledby="tips-title">
+        <button type="button" class="back-btn" data-back>Back home</button>
+        <div class="placeholder-card">
+          <p class="placeholder-kicker">Coming soon</p>
+          <h1 id="tips-title">Top 10 Tips from Real Instructors</h1>
+          <p>This screen is on the way. Soon you’ll get ten plain-word tips from real driving instructors.</p>
+        </div>
+      </section>
+
+      <section class="screen placeholder" id="screen-mistakes" data-screen="mistakes" hidden aria-labelledby="mistakes-title">
+        <button type="button" class="back-btn" data-back>Back home</button>
+        <div class="placeholder-card">
+          <p class="placeholder-kicker">Coming soon</p>
+          <h1 id="mistakes-title">Most-Failed Test Mistakes</h1>
+          <p>This screen is on the way. Soon you’ll see the mistakes that most often fail a driving test, and how to avoid them.</p>
+        </div>
+      </section>
+
+      <section class="screen placeholder" id="screen-videos" data-screen="videos" hidden aria-labelledby="videos-title">
+        <button type="button" class="back-btn" data-back>Back home</button>
+        <div class="placeholder-card">
+          <p class="placeholder-kicker">Coming soon</p>
+          <h1 id="videos-title">Videos</h1>
+          <p>This screen is on the way. Soon you’ll have a video library of short clips for Australian learner drivers.</p>
+        </div>
+      </section>
+
+      <section class="screen placeholder" id="screen-hours" data-screen="hours" hidden aria-labelledby="hours-title">
+        <button type="button" class="back-btn" data-back>Back home</button>
+        <div class="placeholder-card">
+          <p class="placeholder-kicker">Coming soon</p>
+          <h1 id="hours-title">My Hours</h1>
+          <p>This screen is on the way. Soon you’ll be able to track your practice hours here.</p>
+        </div>
+      </section>
+
+      <section class="screen placeholder" id="screen-apps" data-screen="apps" hidden aria-labelledby="apps-title">
+        <button type="button" class="back-btn" data-back>Back home</button>
+        <div class="placeholder-card">
+          <p class="placeholder-kicker">Coming soon</p>
+          <h1 id="apps-title">Licence &amp; Logbook Apps</h1>
+          <p>This screen is on the way. Soon you’ll find links to the official licence and logbook apps for your state or territory.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <noscript>
+    <p class="noscript">Lyssy Learners needs JavaScript for name, theme, and section screens. The home screen still works as a simple page.</p>
+  </noscript>
+
+  <script src="./app.js"></script>
+</body>
+</html>
