@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Lyssy Learners is a friendly home screen for Australian learner drivers. Tips, test mistakes, videos, hours, and official apps — coming soon.">
+  <meta name="description" content="Lyssy Learners is a friendly home screen for Australian learner drivers. Tips, test mistakes, videos, hours, and official licence and logbook apps.">
   <meta name="theme-color" content="#F4A6C1">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -49,7 +49,7 @@
           </div>
           <p class="eyebrow">Your pocket co-pilot</p>
           <h1 id="home-title">Hey, <span id="greeting-name">Alyssa</span></h1>
-          <p class="lede">A calm, friendly guide for Australian learner drivers. Pick a section and we’ll fill it in soon.</p>
+          <p class="lede">A calm, friendly guide for Australian learner drivers. Pick a section to get started.</p>
         </div>
 
         <nav class="section-list" aria-label="App sections">
@@ -179,12 +179,20 @@
         </div>
       </section>
 
-      <section class="screen placeholder" id="screen-apps" data-screen="apps" hidden aria-labelledby="apps-title">
+      <section class="screen apps-screen" id="screen-apps" data-screen="apps" hidden aria-labelledby="apps-title">
         <button type="button" class="back-btn" data-back>Back home</button>
-        <div class="placeholder-card">
-          <p class="placeholder-kicker">Coming soon</p>
+        <div class="apps-intro">
+          <p class="placeholder-kicker">Official links</p>
           <h1 id="apps-title">Licence &amp; Logbook Apps</h1>
-          <p>This screen is on the way. Soon you’ll find links to the official licence and logbook apps for your state or territory.</p>
+          <p class="apps-lede" id="apps-lede">Official apps and pages for your state or territory.</p>
+          <p class="apps-checked" id="apps-checked"></p>
+          <p class="apps-note" id="apps-note"></p>
+        </div>
+        <div id="apps-state-panel"></div>
+        <button type="button" class="apps-other-btn" id="apps-other-btn" aria-expanded="false" aria-controls="apps-other-panel">See other states</button>
+        <div class="apps-other-panel" id="apps-other-panel" hidden>
+          <p class="apps-other-label" id="apps-other-label">Pick a state or territory</p>
+          <div class="apps-state-grid" id="apps-state-grid"></div>
         </div>
       </section>
     </main>
@@ -194,6 +202,7 @@
     <p class="noscript">Lyssy Learners needs JavaScript for name, theme, and section screens. The home screen still works as a simple page.</p>
   </noscript>
 
+  <script src="./apps-data.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
