@@ -1,0 +1,294 @@
+.hours-screen {
+  padding-top: 4px;
+}
+
+.hours-intro,
+.hours-progress,
+.hours-form,
+.hours-history,
+.hours-official {
+  background: var(--surface);
+  border-radius: 24px;
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, white);
+  margin-bottom: 12px;
+}
+
+.hours-intro h1 {
+  font-size: 1.85rem;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+
+.hours-state,
+.hours-lede,
+.hours-note,
+.hours-empty,
+.hours-save-msg,
+.hours-official p,
+.hours-drive-meta,
+.hours-drive-note {
+  margin: 0;
+}
+
+.hours-state {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--chip);
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.hours-lede {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.hours-note {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: var(--chip);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.hours-progress h2,
+.hours-form h2,
+.hours-history h2 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+}
+
+.hours-meters {
+  display: grid;
+  gap: 14px;
+}
+
+.hours-meter-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.hours-meter-label {
+  font-weight: 800;
+}
+
+.hours-meter-value {
+  color: var(--muted);
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.hours-bar {
+  height: 12px;
+  border-radius: 999px;
+  background: var(--chip);
+  overflow: hidden;
+}
+
+.hours-bar > span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent-soft), var(--accent));
+}
+
+.hours-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hours-total-card {
+  padding: 12px;
+  border-radius: 18px;
+  background: var(--chip);
+}
+
+.hours-total-card strong {
+  display: block;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+}
+
+.hours-total-card span {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.hours-form .field {
+  margin-bottom: 12px;
+}
+
+.hours-duration {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hours-when {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.hours-when button,
+.hours-save,
+.hours-cancel,
+.hours-edit,
+.hours-remove,
+.hours-keep {
+  min-height: 48px;
+  border-radius: 16px;
+  font-weight: 800;
+}
+
+.hours-when button {
+  border: 1px solid var(--line);
+  background: var(--chip);
+  color: var(--ink);
+}
+
+.hours-when button[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  background: var(--surface);
+}
+
+.hours-save {
+  width: 100%;
+  border: 0;
+  background: var(--accent-strong);
+  color: #fff;
+}
+
+.hours-cancel {
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid var(--line);
+  background: var(--chip);
+  color: var(--ink);
+}
+
+.hours-save-msg {
+  margin-top: 10px;
+  color: var(--accent-strong);
+  font-weight: 800;
+  min-height: 1.2em;
+}
+
+.hours-empty {
+  color: var(--muted);
+}
+
+.hours-list {
+  display: grid;
+  gap: 10px;
+}
+
+.hours-drive {
+  padding: 14px;
+  border-radius: 18px;
+  background: var(--chip);
+  border: 1px solid var(--line);
+}
+
+.hours-drive-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.hours-drive-date {
+  font-weight: 800;
+}
+
+.hours-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.hours-drive-meta {
+  margin-top: 4px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.hours-drive-note {
+  margin-top: 8px;
+}
+
+.hours-drive-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.hours-edit {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.hours-remove {
+  border: 0;
+  background: #8f1d3d;
+  color: #fff;
+}
+
+html[data-theme="blue"] .hours-remove { background: #1f3f78; }
+html[data-theme="mint"] .hours-remove { background: #145c45; }
+
+.hours-confirm {
+  margin-top: 10px;
+}
+
+.hours-confirm p {
+  margin: 0 0 8px;
+  font-weight: 800;
+}
+
+.hours-keep {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.hours-official p {
+  color: var(--muted);
+}
+
+.hours-official a {
+  color: var(--accent-strong);
+  font-weight: 800;
+}
+
+.hours-form textarea {
+  width: 100%;
+  min-height: 72px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 12px;
+  resize: vertical;
+}

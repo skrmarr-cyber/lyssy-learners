@@ -15,6 +15,7 @@
   <link rel="icon" href="./icons/icon-192.png" type="image/png">
   <link rel="stylesheet" href="./app.css">
   <link rel="stylesheet" href="./videos.css">
+  <link rel="stylesheet" href="./hours.css">
 </head>
 <body>
   <div class="app" id="app">
@@ -188,13 +189,63 @@
         </div>
       </section>
 
-      <section class="screen placeholder" id="screen-hours" data-screen="hours" hidden aria-labelledby="hours-title">
+      <section class="screen hours-screen" id="screen-hours" data-screen="hours" hidden aria-labelledby="hours-title">
         <button type="button" class="back-btn" data-back>Back home</button>
-        <div class="placeholder-card">
-          <p class="placeholder-kicker">Coming soon</p>
+        <div class="hours-intro">
+          <p class="placeholder-kicker">Practice tracker</p>
           <h1 id="hours-title">My Hours</h1>
-          <p>This screen is on the way. Soon you’ll be able to track your practice hours here.</p>
+          <p class="hours-state" id="hours-state">QLD · Queensland</p>
+          <p class="hours-lede" id="hours-lede">Under 25: 100 hours, including 10 at night.</p>
+          <p class="hours-note" id="hours-note"></p>
         </div>
+
+        <div class="hours-progress" id="hours-progress"></div>
+
+        <form class="hours-form" id="hours-form">
+          <h2 id="hours-form-title">Add a drive</h2>
+          <label class="field" for="hours-date">
+            <span>Date</span>
+            <input id="hours-date" name="date" type="date" required>
+          </label>
+          <div class="hours-duration">
+            <label class="field" for="hours-hours">
+              <span>Hours</span>
+              <input id="hours-hours" name="hours" type="number" min="0" max="12" step="1" inputmode="numeric" value="1">
+            </label>
+            <label class="field" for="hours-minutes">
+              <span>Minutes</span>
+              <input id="hours-minutes" name="minutes" type="number" min="0" max="59" step="1" inputmode="numeric" value="0">
+            </label>
+          </div>
+          <div class="hours-when" role="group" aria-label="Day or night driving">
+            <button type="button" id="hours-day" aria-pressed="true">Day</button>
+            <button type="button" id="hours-night" aria-pressed="false">Night</button>
+          </div>
+          <label class="field" for="hours-drive-note">
+            <span>Note (optional)</span>
+            <textarea id="hours-drive-note" name="note" maxlength="80" placeholder="Quiet streets, rain, highway…"></textarea>
+          </label>
+          <button type="submit" class="hours-save" id="hours-save">Save drive</button>
+          <button type="button" class="hours-cancel" id="hours-cancel" hidden>Cancel edit</button>
+          <p class="hours-save-msg" id="hours-save-msg" role="status"></p>
+        </form>
+
+        <div class="hours-history">
+          <h2>Your drives</h2>
+          <div class="hours-list" id="hours-list"></div>
+        </div>
+
+        <div class="hours-official">
+          <p>This is your personal practice tracker. It stays on this phone and does not replace the official logbook. For official apps and pages, open <a href="#apps">Licence &amp; Logbook Apps</a>.</p>
+        </div>
+
+        <details class="about-panel">
+          <summary>Sources / About</summary>
+          <p id="hours-checked"></p>
+          <p id="hours-unofficial"></p>
+          <p>Night driving usually means between sunset and sunrise. Targets follow the state or territory picked on the home screen.</p>
+          <div class="about-sources" id="hours-sources"></div>
+        </details>
       </section>
 
       <section class="screen apps-screen" id="screen-apps" data-screen="apps" hidden aria-labelledby="apps-title">
@@ -224,8 +275,10 @@
   <script src="./mistakes-data.js"></script>
   <script src="./apps-data.js"></script>
   <script src="./videos-data.js"></script>
+  <script src="./hours-data.js"></script>
   <script src="./app.js"></script>
   <script src="./tips-mistakes.js"></script>
   <script src="./videos.js"></script>
+  <script src="./hours.js"></script>
 </body>
 </html>
