@@ -14,6 +14,7 @@
   <link rel="apple-touch-icon" href="./icons/icon-180.png">
   <link rel="icon" href="./icons/icon-192.png" type="image/png">
   <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./videos.css">
 </head>
 <body>
   <div class="app" id="app">
@@ -161,12 +162,23 @@
         </div>
       </section>
 
-      <section class="screen placeholder" id="screen-videos" data-screen="videos" hidden aria-labelledby="videos-title">
+      <section class="screen videos-screen" id="screen-videos" data-screen="videos" hidden aria-labelledby="videos-title">
         <button type="button" class="back-btn" data-back>Back home</button>
-        <div class="placeholder-card">
-          <p class="placeholder-kicker">Coming soon</p>
+        <div class="videos-intro">
+          <p class="placeholder-kicker">Watch before you drive</p>
           <h1 id="videos-title">Videos</h1>
-          <p>This screen is on the way. Soon you’ll have a video library of short clips for Australian learner drivers.</p>
+          <p class="videos-lede" id="videos-lede">Short clips for Australian learner drivers. Your chosen state is shown first.</p>
+          <p class="videos-checked" id="videos-checked"></p>
+        </div>
+        <div class="videos-offline" id="videos-offline" hidden>
+          <p>You are offline. Video players need the internet, so they stay closed until you reconnect. Titles and summaries still work.</p>
+        </div>
+        <div class="videos-filters" id="videos-filters" role="toolbar" aria-label="Filter videos by category"></div>
+        <div class="videos-list" id="videos-list"></div>
+        <div class="videos-footer">
+          <p class="videos-note">Tap Play video to load a privacy-friendly YouTube player. Nothing plays until you tap. YouTube may still show ads.</p>
+          <p class="videos-note" id="videos-creator-note"></p>
+          <p class="videos-note" id="videos-unofficial-note"></p>
         </div>
       </section>
 
@@ -203,6 +215,8 @@
   </noscript>
 
   <script src="./apps-data.js"></script>
+  <script src="./videos-data.js"></script>
   <script src="./app.js"></script>
+  <script src="./videos.js"></script>
 </body>
 </html>
