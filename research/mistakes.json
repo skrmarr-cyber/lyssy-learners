@@ -1,0 +1,277 @@
+{
+  "title": "Most-Failed Test Mistakes",
+  "last_checked": "2026-12-31",
+  "note": "This list combines common mistakes identified by driving instructors and examiners with errors described in official test guides. It is not an official national ranking. The general advice applies across Australia, but each entry names the states or territories whose specific marking rules were checked.",
+  "items": [
+    {
+      "title": "Going over the speed limit",
+      "body": "**What it looks like:** You miss a new speed sign, drive too fast through a school zone during school hours, or don't spot a lower limit at roadworks.\n\n**How it's marked:** Speeding is a fail in NSW, WA and the ACT, and a critical error that ends the test in Queensland. In SA, any breach of road law ends the vehicle on road test. Victoria's 2019 government brochure lists immediate termination for going 5 km/h or more over the limit, going over by any amount for five seconds or more, or speeding at all in an active school zone.\n\n**How to avoid it:** Look well ahead for speed signs, especially near schools, and glance at your speedometer regularly. Slow down below the limit whenever rain, traffic or other conditions make the full speed unsafe.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://www.transport.wa.gov.au/licensing/drivers-licence/get-a-licence/learner-driver-resources/pass-pda",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking/licences/one-off-practical-driving-assessment",
+        "https://www.sa.gov.au/topics/driving-and-transport/licences/tests/practical-driving-test",
+        "https://edge.sitecorecloud.io/stategovernc45d-cftw-production-c9ca/media/Project/TransportWebsite/Forms/what-you-need-to-know-about-your-drive-test.pdf",
+        "https://legislation.act.gov.au/DownloadFile/ni/2020-704/current/PDF/2020-704.PDF"
+      ],
+      "what_it_looks_like": "You miss a new speed sign, drive too fast through a school zone during school hours, or don't spot a lower limit at roadworks.",
+      "why_it_fails": "Speeding is a fail in NSW, WA and the ACT, and a critical error that ends the test in Queensland. In SA, any breach of road law ends the vehicle on road test. Victoria's 2019 government brochure lists immediate termination for going 5 km/h or more over the limit, going over by any amount for five seconds or more, or speeding at all in an active school zone.",
+      "how_to_avoid": "Look well ahead for speed signs, especially near schools, and glance at your speedometer regularly. Slow down below the limit whenever rain, traffic or other conditions make the full speed unsafe."
+    },
+    {
+      "title": "Rolling through stops or crossing the line",
+      "body": "**What it looks like:** Your car is still moving at a stop sign, or you stop past the line or too far away from it.\n\n**How it's marked:** In Queensland, driving through a stop sign is critical, while stopping only slightly over a stop line can be marked as a smaller, non-critical error. In NSW and the NT, failing to stop correctly is a fail item. Access Canberra lists overrunning stop or hold lines as one of the ACT's most common test mistakes.\n\n**How to avoid it:** Bring the car to a complete stop behind the line. Queensland, NSW and the NT describe the correct stop as being within 1 metre of the stop line, without going over it. In Queensland, the examiner can allow for situations where that isn't practical.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking/licences/one-off-practical-driving-assessment",
+        "https://www.gpsdrivingschool.com.au/most-common-driving-test-mistakes/"
+      ],
+      "what_it_looks_like": "Your car is still moving at a stop sign, or you stop past the line or too far away from it.",
+      "why_it_fails": "In Queensland, driving through a stop sign is critical, while stopping only slightly over a stop line can be marked as a smaller, non-critical error. In NSW and the NT, failing to stop correctly is a fail item. Access Canberra lists overrunning stop or hold lines as one of the ACT's most common test mistakes.",
+      "how_to_avoid": "Bring the car to a complete stop behind the line. Queensland, NSW and the NT describe the correct stop as being within 1 metre of the stop line, without going over it. In Queensland, the examiner can allow for situations where that isn't practical."
+    },
+    {
+      "title": "Not giving way",
+      "body": "**What it looks like:** You pull out in front of a car that has priority, turn across the path of a pedestrian, or cut in front of someone when merging.\n\n**How it's marked:** Failing to give way is a fail in NSW, the ACT and the NT, and a critical error in Queensland. In Victoria, failing to give way in a way that forces someone to avoid a crash ends the test.\n\n**How to avoid it:** Approach intersections slowly enough to stop, and check for pedestrians, bikes and cars in every direction. Only go when there's a safe gap, and look again before moving off after stopping at traffic lights.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://legislation.act.gov.au/DownloadFile/ni/2020-704/current/PDF/2020-704.PDF",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf",
+        "https://edge.sitecorecloud.io/stategovernc45d-cftw-production-c9ca/media/Project/TransportWebsite/Forms/what-you-need-to-know-about-your-drive-test.pdf",
+        "https://www.racv.com.au/about-racv/newsroom/learner-tips.html"
+      ],
+      "what_it_looks_like": "You pull out in front of a car that has priority, turn across the path of a pedestrian, or cut in front of someone when merging.",
+      "why_it_fails": "Failing to give way is a fail in NSW, the ACT and the NT, and a critical error in Queensland. In Victoria, failing to give way in a way that forces someone to avoid a crash ends the test.",
+      "how_to_avoid": "Approach intersections slowly enough to stop, and check for pedestrians, bikes and cars in every direction. Only go when there's a safe gap, and look again before moving off after stopping at traffic lights."
+    },
+    {
+      "title": "Skipping mirrors and head checks",
+      "body": "**What it looks like:** You change lanes, pull out from the kerb or reverse after looking only in your mirrors.\n\n**How it's marked:** In Queensland, missing a shoulder check when changing lanes can be a non-critical error, but missing these checks on six occasions fails the test. Not checking an intersection before entering it, or never physically looking behind you while reversing a normal car, is critical. NSW, the NT and the ACT also fail learners who repeatedly miss required checks.\n\n**How to avoid it:** Build a routine: check your mirrors, signal when needed, then do a quick head check before moving sideways. When reversing, look around through your windows as well as using your mirrors and camera.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf",
+        "https://legislation.act.gov.au/DownloadFile/ni/2020-704/current/PDF/2020-704.PDF",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking/licences/one-off-practical-driving-assessment"
+      ],
+      "what_it_looks_like": "You change lanes, pull out from the kerb or reverse after looking only in your mirrors.",
+      "why_it_fails": "In Queensland, missing a shoulder check when changing lanes can be a non-critical error, but missing these checks on six occasions fails the test. Not checking an intersection before entering it, or never physically looking behind you while reversing a normal car, is critical. NSW, the NT and the ACT also fail learners who repeatedly miss required checks.",
+      "how_to_avoid": "Build a routine: check your mirrors, signal when needed, then do a quick head check before moving sideways. When reversing, look around through your windows as well as using your mirrors and camera."
+    },
+    {
+      "title": "Forgetting to indicate, or leaving it on",
+      "body": "**What it looks like:** You turn or change lanes without indicating, indicate at the last second, or forget to cancel the indicator afterwards.\n\n**How it's marked:** Queensland and NSW fail learners who make repeated signalling errors. Queensland counts six signalling errors as a failed test, while the NT fails you for three or more. In Queensland, an incorrect signal that creates a dangerous situation is critical.\n\n**How to avoid it:** Indicate early enough to give others a warning, indicate when leaving a roundabout where required, and check that the indicator has switched off after you finish turning. Signal for at least five seconds before moving off from a parked position.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf"
+      ],
+      "what_it_looks_like": "You turn or change lanes without indicating, indicate at the last second, or forget to cancel the indicator afterwards.",
+      "why_it_fails": "Queensland and NSW fail learners who make repeated signalling errors. Queensland counts six signalling errors as a failed test, while the NT fails you for three or more. In Queensland, an incorrect signal that creates a dangerous situation is critical.",
+      "how_to_avoid": "Indicate early enough to give others a warning, indicate when leaving a roundabout where required, and check that the indicator has switched off after you finish turning. Signal for at least five seconds before moving off from a parked position."
+    },
+    {
+      "title": "Driving too close to other road users",
+      "body": "**What it looks like:** You tailgate the car in front or squeeze past parked cars and cyclists with very little room.\n\n**How it's marked:** Following too closely is a fail in NSW. In Queensland, a gap of one second or less behind another vehicle is critical, as is a gap of less than two seconds in bad conditions. Less serious spacing errors can add up to a fail too.\n\n**How to avoid it:** Pick a fixed object and count the seconds after the car in front passes it until you reach it. NSW requires at least three seconds, and Queensland recommends at least four seconds in built-up areas. Leave extra room in bad weather and when passing cyclists.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf"
+      ],
+      "what_it_looks_like": "You tailgate the car in front or squeeze past parked cars and cyclists with very little room.",
+      "why_it_fails": "Following too closely is a fail in NSW. In Queensland, a gap of one second or less behind another vehicle is critical, as is a gap of less than two seconds in bad conditions. Less serious spacing errors can add up to a fail too.",
+      "how_to_avoid": "Pick a fixed object and count the seconds after the car in front passes it until you reach it. NSW requires at least three seconds, and Queensland recommends at least four seconds in built-up areas. Leave extra room in bad weather and when passing cyclists."
+    },
+    {
+      "title": "Using the wrong lane or turning wide",
+      "body": "**What it looks like:** You turn from the wrong lane, cross a solid line, or swing across the centre line or into another lane during a turn.\n\n**How it's marked:** Disobeying lane markings or regulatory signs can fail your test, including in NSW, WA and the ACT. In Queensland, drifting out of position may be a smaller error, but having a third or more of your car unnecessarily on the wrong side during a turn is critical.\n\n**How to avoid it:** Read lane arrows and signs early and move into the correct lane before you reach the turn. Slow down before turning and stay in a permitted lane as you come out of it.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://www.transport.wa.gov.au/licensing/drivers-licence/get-a-licence/learner-driver-resources/pass-pda",
+        "https://legislation.act.gov.au/DownloadFile/ni/2020-704/current/PDF/2020-704.PDF",
+        "https://www.gpsdrivingschool.com.au/most-common-driving-test-mistakes/"
+      ],
+      "what_it_looks_like": "You turn from the wrong lane, cross a solid line, or swing across the centre line or into another lane during a turn.",
+      "why_it_fails": "Disobeying lane markings or regulatory signs can fail your test, including in NSW, WA and the ACT. In Queensland, drifting out of position may be a smaller error, but having a third or more of your car unnecessarily on the wrong side during a turn is critical.",
+      "how_to_avoid": "Read lane arrows and signs early and move into the correct lane before you reach the turn. Slow down before turning and stay in a permitted lane as you come out of it."
+    },
+    {
+      "title": "Driving onto the kerb or hitting something",
+      "body": "**What it looks like:** During a turn, reverse or park, a wheel goes up onto the kerb, or your car hits another vehicle or object.\n\n**How it's marked:** Driving onto the kerb is a critical error in Queensland and a fail in NSW and the NT. NSW says merely touching the side of the kerb with your wheels won't fail you. In the NT, hitting the tyres against the side of the kerb during a reverse parallel park or three-point turn can fail you.\n\n**How to avoid it:** Slow right down for tight turns and parking, and keep checking where your wheels are in relation to the kerb. If you need more room, stop and safely adjust rather than forcing the turn.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf"
+      ],
+      "what_it_looks_like": "During a turn, reverse or park, a wheel goes up onto the kerb, or your car hits another vehicle or object.",
+      "why_it_fails": "Driving onto the kerb is a critical error in Queensland and a fail in NSW and the NT. NSW says merely touching the side of the kerb with your wheels won't fail you. In the NT, hitting the tyres against the side of the kerb during a reverse parallel park or three-point turn can fail you.",
+      "how_to_avoid": "Slow right down for tight turns and parking, and keep checking where your wheels are in relation to the kerb. If you need more room, stop and safely adjust rather than forcing the turn."
+    },
+    {
+      "title": "Poor parking or refusing to try a manoeuvre",
+      "body": "**What it looks like:** You finish a park too far from the kerb or over a parking line, or you tell the examiner you don't want to attempt a task.\n\n**How it's marked:** Finishing more than 1 metre from the kerb after parking is a fail in NSW. In Queensland, finishing a reverse park 45 cm or more from the kerb is a smaller error. Refusing to attempt part of the test can fail you in Queensland, NSW and WA.\n\n**How to avoid it:** Practise every task in your state's guide until you can do it without help. During the test, park slowly, correct your position safely if needed, and have a go even if a task makes you nervous.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://www.transport.wa.gov.au/licensing/drivers-licence/get-a-licence/learner-driver-resources/pass-pda",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf"
+      ],
+      "what_it_looks_like": "You finish a park too far from the kerb or over a parking line, or you tell the examiner you don't want to attempt a task.",
+      "why_it_fails": "Finishing more than 1 metre from the kerb after parking is a fail in NSW. In Queensland, finishing a reverse park 45 cm or more from the kerb is a smaller error. Refusing to attempt part of the test can fail you in Queensland, NSW and WA.",
+      "how_to_avoid": "Practise every task in your state's guide until you can do it without help. During the test, park slowly, correct your position safely if needed, and have a go even if a task makes you nervous."
+    },
+    {
+      "title": "Driving too slowly or waiting when it's safe to go",
+      "body": "**What it looks like:** You drive well under the speed limit on a clear road, stop unnecessarily, or miss several safe gaps because you're unsure.\n\n**How it's marked:** Holding up other traffic for no good reason can fail your test. Queensland treats some cases as smaller errors, but driving so slowly that you block traffic or create danger is critical. NSW lists driving significantly below the limit without needing to, and giving way unnecessarily, among its fail items.\n\n**How to avoid it:** Speed up smoothly to a safe, legal speed that matches the traffic around you. Once you've checked that it's clear and road rules allow you to go, move off confidently.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://monikasdrivingschool.com.au/blog/10-tips-to-pass-driving-test-melbourne/"
+      ],
+      "what_it_looks_like": "You drive well under the speed limit on a clear road, stop unnecessarily, or miss several safe gaps because you're unsure.",
+      "why_it_fails": "Holding up other traffic for no good reason can fail your test. Queensland treats some cases as smaller errors, but driving so slowly that you block traffic or create danger is critical. NSW lists driving significantly below the limit without needing to, and giving way unnecessarily, among its fail items.",
+      "how_to_avoid": "Speed up smoothly to a safe, legal speed that matches the traffic around you. Once you've checked that it's clear and road rules allow you to go, move off confidently."
+    },
+    {
+      "title": "Losing control or rolling back on a hill",
+      "body": "**What it looks like:** Your car rolls backwards when you start on a hill, the wheels spin, or you coast with the clutch down or the car in neutral.\n\n**How it's marked:** In NSW and the NT, rolling back more than 50 cm when moving off is a fail, as are other losses of control. Queensland also fails you for critical errors such as losing control of the steering.\n\n**How to avoid it:** Practise hill starts with the handbrake or park brake, and keep control of the brakes while you're stopped. Practise changing gears smoothly so the car stays fully under your control.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf"
+      ],
+      "what_it_looks_like": "Your car rolls backwards when you start on a hill, the wheels spin, or you coast with the clutch down or the car in neutral.",
+      "why_it_fails": "In NSW and the NT, rolling back more than 50 cm when moving off is a fail, as are other losses of control. Queensland also fails you for critical errors such as losing control of the steering.",
+      "how_to_avoid": "Practise hill starts with the handbrake or park brake, and keep control of the brakes while you're stopped. Practise changing gears smoothly so the car stays fully under your control."
+    },
+    {
+      "title": "Stalling a manual car",
+      "body": "**What it looks like:** The engine cuts out when you move off, change gears or stop, and you take a while to get going again.\n\n**How it's marked:** In Queensland, one stall is usually a non-critical error. Six stalling errors mean a fail, and stalling in a way that blocks traffic or adds to a dangerous situation is critical.\n\n**How to avoid it:** Practise smooth clutch control until starts and gear changes feel natural. If you do stall, stay calm and restart safely without delaying traffic.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.gpsdrivingschool.com.au/most-common-driving-test-mistakes/"
+      ],
+      "what_it_looks_like": "The engine cuts out when you move off, change gears or stop, and you take a while to get going again.",
+      "why_it_fails": "In Queensland, one stall is usually a non-critical error. Six stalling errors mean a fail, and stalling in a way that blocks traffic or adds to a dangerous situation is critical.",
+      "how_to_avoid": "Practise smooth clutch control until starts and gear changes feel natural. If you do stall, stay calm and restart safely without delaying traffic."
+    },
+    {
+      "title": "Needing the examiner to step in",
+      "body": "**What it looks like:** The examiner has to warn you to brake, grab the wheel or use the other pedals to stop something dangerous from happening.\n\n**How it's marked:** WA automatically fails you if the assessor has to step in or help to avoid danger. NSW fails you if the testing officer has to give you verbal or physical assistance, and In Queensland, the critical error behind the examiner stepping in ends the test and means you fail.\n\n**How to avoid it:** Look well ahead and slow down early when you see possible hazards, like parked cars, kids near the road or an unclear intersection. Only book your test when you can make these decisions on your own.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://www.transport.wa.gov.au/licensing/drivers-licence/get-a-licence/learner-driver-resources/pass-pda",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking/licences/one-off-practical-driving-assessment"
+      ],
+      "what_it_looks_like": "The examiner has to warn you to brake, grab the wheel or use the other pedals to stop something dangerous from happening.",
+      "why_it_fails": "WA automatically fails you if the assessor has to step in or help to avoid danger. NSW fails you if the testing officer has to give you verbal or physical assistance, and In Queensland, the critical error behind the examiner stepping in ends the test and means you fail.",
+      "how_to_avoid": "Look well ahead and slow down early when you see possible hazards, like parked cars, kids near the road or an unclear intersection. Only book your test when you can make these decisions on your own."
+    },
+    {
+      "title": "Using your phone or not wearing your seatbelt",
+      "body": "**What it looks like:** You check a message while stopped at the lights, or start driving without your seatbelt fastened.\n\n**How it's marked:** Using a mobile phone or not wearing a seatbelt is a fail in NSW and the NT, and a critical error in Queensland. Queensland also treats hands-free phone use by learner drivers under 25 as a critical error.\n\n**How to avoid it:** Turn your phone off before the test, as Queensland requires, and put it away. Buckle up every time before you move off, and drive the car yourself instead of using cruise control or parking assistance.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.qld.gov.au/transport/licensing/getting/practical-tests",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf"
+      ],
+      "what_it_looks_like": "You check a message while stopped at the lights, or start driving without your seatbelt fastened.",
+      "why_it_fails": "Using a mobile phone or not wearing a seatbelt is a fail in NSW and the NT, and a critical error in Queensland. Queensland also treats hands-free phone use by learner drivers under 25 as a critical error.",
+      "how_to_avoid": "Turn your phone off before the test, as Queensland requires, and put it away. Buckle up every time before you move off, and drive the car yourself instead of using cruise control or parking assistance."
+    },
+    {
+      "title": "Turning up with an unsuitable car",
+      "body": "**What it looks like:** The brake lights or indicators don't work, the tyres are worn, the registration has expired, or loose objects are rolling around inside.\n\n**How it's marked:** This usually stops the test from going ahead rather than being scored as a driving error. Queensland, NSW, WA and the ACT can cancel or end the test if the car is unsuitable, and you may have to pay for another test.\n\n**How to avoid it:** A day or two before, check the registration, tyres, lights, indicators, brakes, seatbelts and windows, and secure any loose items. Compare your car with your state's checklist, because each state has its own requirements.",
+      "states": "all",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf",
+        "https://www.qld.gov.au/transport/licensing/getting/practical-tests",
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf",
+        "https://www.transport.wa.gov.au/licensing/drivers-licence/get-a-licence/learner-driver-resources/pass-pda",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking/licences/one-off-practical-driving-assessment"
+      ],
+      "what_it_looks_like": "The brake lights or indicators don't work, the tyres are worn, the registration has expired, or loose objects are rolling around inside.",
+      "why_it_fails": "This usually stops the test from going ahead rather than being scored as a driving error. Queensland, NSW, WA and the ACT can cancel or end the test if the car is unsuitable, and you may have to pay for another test.",
+      "how_to_avoid": "A day or two before, check the registration, tyres, lights, indicators, brakes, seatbelts and windows, and secure any loose items. Compare your car with your state's checklist, because each state has its own requirements."
+    }
+  ],
+  "state_differences": [
+    {
+      "title": "Queensland",
+      "body": "One critical error ends the Q-SAFE test and means you fail. Smaller, non-critical errors also add up: nine or more means you fail, even though the test continues to the end. Repeating certain smaller errors, such as six signalling errors, also fails the test.",
+      "sources": [
+        "https://www.publications.qld.gov.au/dataset/641f0b53-1cf6-4369-9852-5f1fac9dfcce/resource/d084364f-c22b-49dd-b22b-2f5c96129efd/download/q-safe-qld-driver-licence-assessment-manual.pdf"
+      ]
+    },
+    {
+      "title": "New South Wales",
+      "body": "You need at least 90% and no fail items. After most fail items, the test continues so the examiner can assess the rest of your driving, but you can't pass. The examiner can stop the test if there's an obvious danger or you won't cooperate.",
+      "sources": [
+        "https://www.nsw.gov.au/sites/default/files/2021-08/guide-to-driving-test.pdf"
+      ]
+    },
+    {
+      "title": "Victoria",
+      "body": "The test has two on-road stages, and you must pass the first to continue to the second. The most serious errors stop the test immediately. Victoria's speeding thresholds for an immediate stop are different from states where any speeding is a fail. This information comes from a Victorian Government brochure dated March 2019; check current VicRoads guidance before your test.",
+      "sources": [
+        "https://edge.sitecorecloud.io/stategovernc45d-cftw-production-c9ca/media/Project/TransportWebsite/Forms/what-you-need-to-know-about-your-drive-test.pdf"
+      ]
+    },
+    {
+      "title": "South Australia",
+      "body": "You can take a vehicle on road test (VORT) or complete competency-based training and assessment with an instructor. For the VORT, you need a score of 90% or more, and any breach of road law is an immediate fail that ends the test.",
+      "sources": [
+        "https://www.sa.gov.au/topics/driving-and-transport/licences/tests/practical-driving-test"
+      ]
+    },
+    {
+      "title": "Western Australia",
+      "body": "The practical driving assessment includes following directions and doing set exercises. Speeding, disobeying a regulatory sign, not wearing a seatbelt and needing the assessor to help avoid danger are among the errors that automatically fail the test.",
+      "sources": [
+        "https://www.transport.wa.gov.au/licensing/drivers-licence/get-a-licence/learner-driver-resources/pass-pda"
+      ]
+    },
+    {
+      "title": "Tasmania",
+      "body": "Tasmania assesses seven skills: looking, signalling, flow, movement, path, responsiveness and vehicle management. Assessors expect mirror checks, head checks and signalling to become automatic habits. Check the current Tasmanian guidance for how individual errors affect your result.",
+      "sources": [
+        "https://www.transport.tas.gov.au/licensing/driving_assessments/what_are_the_criteria_for_car_driving_assessments"
+      ]
+    },
+    {
+      "title": "Australian Capital Territory",
+      "body": "The one-off government assessment needs at least 90%, and any mandatory fail item means an automatic fail. The examiner decides whether to stop the test depending on how serious the error is. You can also qualify through competency-based training and assessment.",
+      "sources": [
+        "https://legislation.act.gov.au/DownloadFile/ni/2020-704/current/PDF/2020-704.PDF",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking/licences/one-off-practical-driving-assessment"
+      ]
+    },
+    {
+      "title": "Northern Territory",
+      "body": "After most fail items, the test continues but you can't pass, similar to NSW. The NT fails you for three or more signalling errors and has its own limits for parking and three-point turns. Dangerous driving can stop the test immediately.",
+      "sources": [
+        "https://nt.gov.au/_media/docs/driving,-transport-and-marine/driver_licenses/get-your-driver-licence/a-guide-to-the-driving-test.pdf"
+      ]
+    }
+  ]
+}
