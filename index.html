@@ -14,6 +14,7 @@
   <link rel="apple-touch-icon" href="./icons/icon-180.png">
   <link rel="icon" href="./icons/icon-192.png" type="image/png">
   <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./videos.css">
 </head>
 <body>
   <div class="app" id="app">
@@ -165,12 +166,25 @@
         <div id="mistakes-about"></div>
       </section>
 
-      <section class="screen placeholder" id="screen-videos" data-screen="videos" hidden aria-labelledby="videos-title">
+      <section class="screen videos-screen" id="screen-videos" data-screen="videos" hidden aria-labelledby="videos-title">
         <button type="button" class="back-btn" data-back>Back home</button>
-        <div class="placeholder-card">
-          <p class="placeholder-kicker">Coming soon</p>
+        <div class="videos-head">
           <h1 id="videos-title">Videos</h1>
-          <p>This screen is on the way. Soon you’ll have a video library of short clips for Australian learner drivers.</p>
+          <p class="videos-lede" id="videos-lede">Queensland first</p>
+        </div>
+        <div class="videos-offline" id="videos-offline" hidden>
+          <p>You’re offline. Players stay closed until you reconnect.</p>
+        </div>
+        <div class="videos-filters" id="videos-filters" role="toolbar" aria-label="Filter videos"></div>
+        <div class="videos-list" id="videos-list"></div>
+        <div class="videos-footer">
+          <button type="button" class="videos-about-btn" id="videos-about-btn" aria-expanded="false" aria-controls="videos-about-panel">About</button>
+          <div class="videos-about-panel" id="videos-about-panel" hidden>
+            <p id="videos-checked"></p>
+            <p id="videos-creator-note"></p>
+            <p id="videos-unofficial-note"></p>
+            <p>Tap Play to load a privacy-friendly YouTube player. YouTube may still show ads.</p>
+          </div>
         </div>
       </section>
 
@@ -209,7 +223,9 @@
   <script src="./tips-data.js"></script>
   <script src="./mistakes-data.js"></script>
   <script src="./apps-data.js"></script>
+  <script src="./videos-data.js"></script>
   <script src="./app.js"></script>
   <script src="./tips-mistakes.js"></script>
+  <script src="./videos.js"></script>
 </body>
 </html>

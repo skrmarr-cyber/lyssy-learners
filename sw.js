@@ -8,6 +8,9 @@ const ASSETS = [
   "./mistakes-data.js",
   "./tips-mistakes.js",
   "./apps-data.js",
+  "./videos.css",
+  "./videos.js",
+  "./videos-data.js",
   "./manifest.webmanifest",
   "./icons/icon-180.png",
   "./icons/icon-192.png",
@@ -52,6 +55,11 @@ function isHtmlRequest(request) {
 self.addEventListener("fetch", function (event) {
   const request = event.request;
   if (request.method !== "GET") {
+    return;
+  }
+
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) {
     return;
   }
 
