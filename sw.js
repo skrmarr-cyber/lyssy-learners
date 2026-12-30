@@ -1,4 +1,4 @@
-const CACHE = "lyssy-drive-v3";
+const CACHE = "lyssy-drive-v5";
 const ASSETS = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const ASSETS = [
   "./tips-data.js",
   "./mistakes-data.js",
   "./tips-mistakes.js",
+  "./apps-data.js",
   "./manifest.webmanifest",
   "./icons/icon-180.png",
   "./icons/icon-192.png",
