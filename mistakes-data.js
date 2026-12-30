@@ -18,6 +18,8 @@ window.LYSSY_MISTAKES = {
   items: [
     {
       title: "Going over the speed limit",
+      line: "Watch the speed signs.",
+      icon: "🚦",
       looksLike: "You miss a new speed sign, drive too fast through a school zone during school hours, or don't spot a lower limit at roadworks.",
       avoid: "Look well ahead for speed signs, especially near schools, and glance at your speedometer regularly. Slow down below the limit whenever rain, traffic or other conditions make the full speed unsafe.",
       labels: {
@@ -48,6 +50,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Rolling through stops or crossing the line",
+      line: "Stop fully, behind the line.",
+      icon: "🛑",
       looksLike: "Your car is still moving at a stop sign, or you stop past the line or too far away from it.",
       avoid: "Bring the car to a complete stop behind the line.",
       avoidByState: {
@@ -77,6 +81,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Not giving way",
+      line: "Wait for a safe gap.",
+      icon: "↩️",
       looksLike: "You pull out in front of a car that has priority, turn across the path of a pedestrian, or cut in front of someone when merging.",
       avoid: "Approach intersections slowly enough to stop, and check for pedestrians, bikes and cars in every direction. Only go when there's a safe gap, and look again before moving off after stopping at traffic lights.",
       labels: {
@@ -104,6 +110,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Skipping mirrors and head checks",
+      line: "Don't skip the head check.",
+      icon: "👁️",
       looksLike: "You change lanes, pull out from the kerb or reverse after looking only in your mirrors.",
       avoid: "Build a routine: check your mirrors, signal when needed, then do a quick head check before moving sideways. When reversing, look around through your windows as well as using your mirrors and camera.",
       labels: {
@@ -128,6 +136,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Forgetting to indicate, or leaving it on",
+      line: "Indicate early. Cancel after.",
+      icon: "💡",
       looksLike: "You turn or change lanes without indicating, indicate at the last second, or forget to cancel the indicator afterwards.",
       avoid: "Indicate early enough to give others a warning, indicate when leaving a roundabout where required, and check that the indicator has switched off after you finish turning. Signal for at least five seconds before moving off from a parked position.",
       labels: {
@@ -148,6 +158,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Driving too close to other road users",
+      line: "Leave a real gap.",
+      icon: "↔️",
       looksLike: "You tailgate the car in front or squeeze past parked cars and cyclists with very little room.",
       avoid: "Pick a fixed object and count the seconds after the car in front passes it until you reach it. Leave extra room in bad weather and when passing cyclists.",
       avoidByState: {
@@ -169,6 +181,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Using the wrong lane or turning wide",
+      line: "Pick the right lane. Don't swing wide.",
+      icon: "🛣️",
       looksLike: "You turn from the wrong lane, cross a solid line, or swing across the centre line or into another lane during a turn.",
       avoid: "Read lane arrows and signs early and move into the correct lane before you reach the turn. Slow down before turning and stay in a permitted lane as you come out of it.",
       labels: {
@@ -193,6 +207,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Driving onto the kerb or hitting something",
+      line: "Keep your wheels off the kerb.",
+      icon: "🧱",
       looksLike: "During a turn, reverse or park, a wheel goes up onto the kerb, or your car hits another vehicle or object.",
       avoid: "Slow right down for tight turns and parking, and keep checking where your wheels are in relation to the kerb. If you need more room, stop and safely adjust rather than forcing the turn.",
       labels: {
@@ -213,6 +229,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Poor parking or refusing to try a manoeuvre",
+      line: "Park close. Always have a go.",
+      icon: "🅿️",
       looksLike: "You finish a park too far from the kerb or over a parking line, or you tell the examiner you don't want to attempt a task.",
       avoid: "Practise every task in your state's guide until you can do it without help. During the test, park slowly, correct your position safely if needed, and have a go even if a task makes you nervous.",
       labels: {
@@ -234,6 +252,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Driving too slowly or waiting when it's safe to go",
+      line: "Don't crawl when it's safe to go.",
+      icon: "🐢",
       looksLike: "You drive well under the speed limit on a clear road, stop unnecessarily, or miss several safe gaps because you're unsure.",
       avoid: "Speed up smoothly to a safe, legal speed that matches the traffic around you. Once you've checked that it's clear and road rules allow you to go, move off confidently.",
       labels: {
@@ -253,6 +273,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Losing control or rolling back on a hill",
+      line: "Don't roll back on a hill.",
+      icon: "⛰️",
       looksLike: "Your car rolls backwards when you start on a hill, the wheels spin, or you coast with the clutch down or the car in neutral.",
       avoid: "Practise hill starts with the handbrake or park brake, and keep control of the brakes while you're stopped. Practise changing gears smoothly so the car stays fully under your control.",
       labels: {
@@ -273,6 +295,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Stalling a manual car",
+      line: "Keep the car from stalling.",
+      icon: "⚙️",
       looksLike: "The engine cuts out when you move off, change gears or stop, and you take a while to get going again.",
       avoid: "Practise smooth clutch control until starts and gear changes feel natural. If you do stall, stay calm and restart safely without delaying traffic.",
       labels: {
@@ -288,6 +312,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Needing the examiner to step in",
+      line: "Drive so the examiner never steps in.",
+      icon: "🧑‍🏫",
       looksLike: "The examiner has to warn you to brake, grab the wheel or use the other pedals to stop something dangerous from happening.",
       avoid: "Look well ahead and slow down early when you see possible hazards, like parked cars, kids near the road or an unclear intersection. Only book your test when you can make these decisions on your own.",
       labels: {
@@ -309,6 +335,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Using your phone or not wearing your seatbelt",
+      line: "Phone away. Belt on.",
+      icon: "📱",
       looksLike: "You check a message while stopped at the lights, or start driving without your seatbelt fastened.",
       avoid: "Put your phone away before the test. Buckle up every time before you move off, and drive the car yourself instead of using cruise control or parking assistance.",
       avoidByState: {
@@ -333,6 +361,8 @@ window.LYSSY_MISTAKES = {
     },
     {
       title: "Turning up with an unsuitable car",
+      line: "Check the car before test day.",
+      icon: "🔧",
       looksLike: "The brake lights or indicators don't work, the tyres are worn, the registration has expired, or loose objects are rolling around inside.",
       avoid: "A day or two before, check the registration, tyres, lights, indicators, brakes, seatbelts and windows, and secure any loose items. Compare your car with your state's checklist, because each state has its own requirements.",
       labels: {
@@ -359,6 +389,7 @@ window.LYSSY_MISTAKES = {
   ],
   stateDifferences: {
     QLD: {
+      line: "One critical error ends the test.",
       title: "Queensland",
       body: "One critical error ends the Q-SAFE test and means you fail. Smaller, non-critical errors also add up: nine or more means you fail, even though the test continues to the end. Repeating certain smaller errors, such as six signalling errors, also fails the test.",
       sources: [
@@ -366,6 +397,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     NSW: {
+      line: "You need 90% and no fail items.",
       title: "New South Wales",
       body: "You need at least 90% and no fail items. After most fail items, the test continues so the examiner can assess the rest of your driving, but you can't pass. The examiner can stop the test if there's an obvious danger or you won't cooperate.",
       sources: [
@@ -373,6 +405,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     VIC: {
+      line: "Pass stage one to keep going.",
       title: "Victoria",
       body: "The test has two on-road stages, and you must pass the first to continue to the second. The most serious errors stop the test immediately. Victoria's speeding thresholds for an immediate stop are different from states where any speeding is a fail. This information comes from a Victorian Government brochure dated March 2019; check current VicRoads guidance before your test.",
       sources: [
@@ -380,6 +413,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     SA: {
+      line: "Any road-law breach ends the VORT.",
       title: "South Australia",
       body: "You can take a vehicle on road test (VORT) or complete competency-based training and assessment with an instructor. For the VORT, you need a score of 90% or more, and any breach of road law is an immediate fail that ends the test.",
       sources: [
@@ -387,6 +421,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     WA: {
+      line: "Some errors automatically fail the test.",
       title: "Western Australia",
       body: "The practical driving assessment includes following directions and doing set exercises. Speeding, disobeying a regulatory sign, not wearing a seatbelt and needing the assessor to help avoid danger are among the errors that automatically fail the test.",
       sources: [
@@ -394,6 +429,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     TAS: {
+      line: "Seven skills, checked as habits.",
       title: "Tasmania",
       body: "Tasmania assesses seven skills: looking, signalling, flow, movement, path, responsiveness and vehicle management. Assessors expect mirror checks, head checks and signalling to become automatic habits. Check the current Tasmanian guidance for how individual errors affect your result.",
       sources: [
@@ -401,6 +437,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     ACT: {
+      line: "90% plus no mandatory fail items.",
       title: "Australian Capital Territory",
       body: "The one-off government assessment needs at least 90%, and any mandatory fail item means an automatic fail. The examiner decides whether to stop the test depending on how serious the error is. You can also qualify through competency-based training and assessment.",
       sources: [
@@ -409,6 +446,7 @@ window.LYSSY_MISTAKES = {
       ]
     },
     NT: {
+      line: "Three signalling errors can fail you.",
       title: "Northern Territory",
       body: "After most fail items, the test continues but you can't pass, similar to NSW. The NT fails you for three or more signalling errors and has its own limits for parking and three-point turns. Dangerous driving can stop the test immediately.",
       sources: [

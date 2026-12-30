@@ -611,135 +611,138 @@ h2 {
 }
 
 .guide-screen {
-  padding-top: 8px;
+  padding-top: 4px;
 }
 
 .guide-intro h1 {
-  font-size: 1.7rem;
-  margin-bottom: 10px;
+  font-size: 1.85rem;
+  line-height: 1.15;
+  margin: 0 0 8px;
 }
 
 .guide-state,
-.guide-note,
-.guide-checked,
-.card-sources,
-.card-checked,
-.expand-hint,
-.muted-note {
+.guide-hint {
   margin: 0;
 }
 
 .guide-state {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--chip);
   font-weight: 800;
-  font-size: 1rem;
-  margin-bottom: 8px;
+  font-size: 0.92rem;
 }
 
-.guide-note,
-.guide-checked {
+.guide-hint {
+  margin-top: 10px;
   color: var(--muted);
-  font-size: 0.92rem;
-  margin-bottom: 8px;
+  font-size: 1rem;
 }
 
 .guide-list {
   display: grid;
-  gap: 12px;
-  margin-top: 14px;
+  gap: 10px;
+  margin-top: 16px;
 }
 
 .tip-card,
 .mistake-card,
 .state-overview {
   background: var(--surface);
-  border-radius: 24px;
-  padding: 18px 16px 16px;
+  border-radius: 22px;
   box-shadow: var(--shadow);
   border: 1px solid color-mix(in srgb, var(--line) 70%, white);
 }
 
-.tip-card h2,
-.mistake-card h2,
-.state-overview h2 {
-  font-size: 1.28rem;
-  line-height: 1.25;
-  margin: 0 0 8px;
+.tip-card > summary,
+.mistake-card > summary,
+.state-overview > summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  list-style: none;
+  cursor: pointer;
+  padding: 16px;
 }
 
-.tip-card p,
-.mistake-card p,
-.state-overview p,
-.mistake-body p {
-  margin: 0 0 10px;
-  font-size: 1.05rem;
+.tip-card > summary::-webkit-details-marker,
+.mistake-card > summary::-webkit-details-marker,
+.state-overview > summary::-webkit-details-marker {
+  display: none;
 }
 
-.tip-number {
-  width: 44px;
-  height: 44px;
+.card-icon {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
   border-radius: 16px;
   display: grid;
   place-items: center;
   background: var(--chip);
+  font-size: 1.35rem;
+}
+
+.card-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.card-kicker {
   color: var(--accent-strong);
+  font-size: 0.75rem;
   font-weight: 800;
-  font-size: 1.25rem;
-  margin-bottom: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.card-copy strong {
+  font-size: 1.12rem;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.card-copy span:last-child {
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.card-detail {
+  padding: 0 16px 16px 74px;
+}
+
+.card-detail p,
+.card-detail h3 {
+  margin: 0 0 10px;
+}
+
+.card-detail p {
+  font-size: 1.02rem;
+}
+
+.card-detail h3 {
+  font-size: 1rem;
 }
 
 .state-note {
   background: var(--chip);
   border-radius: 16px;
   padding: 10px 12px;
-  font-weight: 600;
-}
-
-.muted-note {
-  font-weight: 500;
-  color: var(--muted);
-}
-
-.card-sources,
-.card-checked {
-  color: var(--muted);
-  font-size: 0.78rem;
-  line-height: 1.4;
-}
-
-.card-sources a {
-  color: var(--accent-strong);
-}
-
-.mistake-card {
-  padding: 0;
-}
-
-.mistake-card > summary {
-  list-style: none;
-  cursor: pointer;
-  padding: 16px;
-}
-
-.mistake-card > summary::-webkit-details-marker {
-  display: none;
-}
-
-.mistake-labels {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 8px;
+  font-weight: 700;
 }
 
 .mistake-label {
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
-  padding: 0 10px;
+  width: fit-content;
+  min-height: 24px;
+  padding: 0 8px;
   border-radius: 999px;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.02em;
 }
 
 .label-instant {
@@ -752,69 +755,51 @@ h2 {
   color: #4a3a12;
 }
 
-.label-addup,
-.label-fail {
+.label-fail,
+.label-note {
   background: #f3d0dc;
   color: #6d2040;
 }
 
-.label-stop,
-.label-note {
-  background: var(--chip);
-  color: var(--ink);
-}
-
-.expand-hint {
-  display: block;
-  color: var(--accent-strong);
-  font-weight: 800;
-  font-size: 0.92rem;
-}
-
-.mistake-card[open] .expand-hint {
-  display: none;
-}
-
-.mistake-body {
-  padding: 0 16px 16px;
-}
-
-.mistake-body h3 {
-  margin: 0 0 6px;
-  font-size: 1.05rem;
-}
-
-.other-notes {
-  margin: 0 0 10px;
+.other-notes,
+.about-panel {
+  margin-top: 4px;
   color: var(--muted);
   font-size: 0.88rem;
 }
 
-.other-notes summary {
+.other-notes summary,
+.about-panel summary {
   cursor: pointer;
-  font-weight: 700;
-  min-height: 36px;
-  list-style: disclosure-closed;
-}
-
-.other-notes[open] summary {
-  list-style: disclosure-open;
-}
-
-.guide-kicker {
-  color: var(--accent-strong);
   font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  font-size: 0.78rem;
+  min-height: 36px;
+}
+
+.about-panel {
+  margin-top: 18px;
+  padding: 4px 2px 8px;
+}
+
+.about-panel p {
+  margin: 8px 0 0;
+}
+
+.about-sources {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.about-sources a {
+  color: var(--accent-strong);
 }
 
 html[data-theme="blue"] .label-instant { background: #1f3f78; }
 html[data-theme="mint"] .label-instant { background: #145c45; }
-html[data-theme="blue"] .label-addup,
-html[data-theme="blue"] .label-fail { background: #d5e4fb; color: #1d3f78; }
-html[data-theme="mint"] .label-addup,
-html[data-theme="mint"] .label-fail { background: #cfeedd; color: #145c45; }
+html[data-theme="blue"] .label-fail,
+html[data-theme="blue"] .label-note { background: #d5e4fb; color: #1d3f78; }
+html[data-theme="mint"] .label-fail,
+html[data-theme="mint"] .label-note { background: #cfeedd; color: #145c45; }
 
 @media (min-width: 431px) {
   body {

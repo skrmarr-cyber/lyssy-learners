@@ -7,6 +7,8 @@
   const mistakesRoot = document.getElementById("mistakes-list");
   const tipsIntro = document.getElementById("tips-intro");
   const mistakesIntro = document.getElementById("mistakes-intro");
+  const tipsAbout = document.getElementById("tips-about");
+  const mistakesAbout = document.getElementById("mistakes-about");
   const stateSelect = document.getElementById("state-select");
 
   function escapeHtml(value) {
@@ -26,8 +28,22 @@
     return (mistakesData.stateNames && mistakesData.stateNames[code]) || code;
   }
 
-  function sourceList(sources, lastChecked) {
-    const links = (sources || [])
+  function uniqueSources(groups) {
+    const seen = {};
+    const list = [];
+    (groups || []).forEach(function (sources) {
+      (sources || []).forEach(function (source) {
+        if (!source || !source.url || seen[source.url]) return;
+        seen[source.url] = true;
+        list.push(source);
+      });
+    });
+    return list;
+  }
+
+  function aboutPanel(data, sourceGroups) {
+    const sources = uniqueSources(sourceGroups);
+    const links = sources
       .map(function (source) {
         return (
           '<a href="' +
@@ -37,170 +53,175 @@
           "</a>"
         );
       })
-      .join("<br>");
+      .join("");
     return (
-      '<p class="card-sources">Sources: ' +
-      (links || "See official test guides.") +
-      '</p><p class="card-checked">Last checked: ' +
-      escapeHtml(lastChecked) +
-      "</p>"
+      '<details class="about-panel">' +
+      "<summary>Sources / About</summary>" +
+      "<p>" +
+      escapeHtml(data.note) +
+      "</p>" +
+      "<p>" +
+      escapeHtml(data.unofficialNote) +
+      "</p>" +
+      "<p>Last checked: " +
+      escapeHtml(data.lastChecked) +
+      "</p>" +
+      '<div class="about-sources">' +
+      links +
+      "</div>" +
+      "</details>"
     );
+  }
+
+  function primaryLabel(labels) {
+    const order = ["Instant fail", "Fail item", "Test may stop", "Can add up", "Minor error", "Common mistake"];
+    for (let i = 0; i < order.length; i += 1) {
+      if ((labels || []).indexOf(order[i]) !== -1) return order[i];
+    }
+    return "";
   }
 
   function labelClass(label) {
     const key = String(label || "").toLowerCase();
     if (key.indexOf("instant") !== -1) return "label-instant";
     if (key.indexOf("minor") !== -1) return "label-minor";
-    if (key.indexOf("add up") !== -1) return "label-addup";
-    if (key.indexOf("stop") !== -1) return "label-stop";
-    if (key.indexOf("fail") !== -1) return "label-fail";
+    if (key.indexOf("fail") !== -1 || key.indexOf("add up") !== -1) return "label-fail";
     return "label-note";
-  }
-
-  function renderIntro(node, data, state) {
-    if (!node) return;
-    node.innerHTML =
-      '<p class="guide-state">Showing notes for ' +
-      escapeHtml(stateName(state)) +
-      " (" +
-      escapeHtml(state) +
-      ").</p>" +
-      '<p class="guide-note">' +
-      escapeHtml(data.note) +
-      "</p>" +
-      '<p class="guide-note">' +
-      escapeHtml(data.unofficialNote) +
-      "</p>" +
-      '<p class="guide-checked">Last checked: ' +
-      escapeHtml(data.lastChecked) +
-      "</p>";
   }
 
   function otherStateNotes(notes, state) {
     const entries = Object.keys(notes || {}).filter(function (code) {
       return code !== state && notes[code];
     });
-    if (!entries.length) {
-      return "";
-    }
+    if (!entries.length) return "";
     return (
       '<details class="other-notes">' +
-      "<summary>Notes for other states</summary>" +
+      "<summary>Other states</summary>" +
       entries
         .map(function (code) {
-          return (
-            '<p><strong>' +
-            escapeHtml(code) +
-            ":</strong> " +
-            escapeHtml(notes[code]) +
-            "</p>"
-          );
+          return "<p><strong>" + escapeHtml(code) + ":</strong> " + escapeHtml(notes[code]) + "</p>";
         })
         .join("") +
       "</details>"
     );
   }
 
+  function renderIntro(node, state, hint) {
+    if (!node) return;
+    node.innerHTML =
+      '<p class="guide-state">' +
+      escapeHtml(stateName(state)) +
+      '</p><p class="guide-hint">' +
+      escapeHtml(hint) +
+      "</p>";
+  }
+
   function renderTips() {
     if (!tipsRoot) return;
     const state = currentState();
-    renderIntro(tipsIntro, tipsData, state);
+    renderIntro(tipsIntro, state, "Tap a card for the full tip.");
     tipsRoot.innerHTML = (tipsData.items || [])
       .map(function (item, index) {
         const ownNote = item.stateNotes && item.stateNotes[state];
-        const otherNotes = item.stateNotes || {};
         return (
-          '<article class="tip-card">' +
-          '<p class="tip-number" aria-hidden="true">' +
+          '<details class="tip-card">' +
+          "<summary>" +
+          '<span class="card-icon" aria-hidden="true">' +
+          escapeHtml(item.icon || String(index + 1)) +
+          "</span>" +
+          '<span class="card-copy">' +
+          '<span class="card-kicker">Tip ' +
           (index + 1) +
-          "</p>" +
-          "<h2>" +
+          "</span>" +
+          "<strong>" +
           escapeHtml(item.title) +
-          "</h2>" +
+          "</strong>" +
+          "<span>" +
+          escapeHtml(item.line || item.body) +
+          "</span>" +
+          "</span>" +
+          "</summary>" +
+          '<div class="card-detail">' +
           "<p>" +
           escapeHtml(item.body) +
           "</p>" +
-          (ownNote
-            ? '<p class="state-note"><strong>' +
-              escapeHtml(state) +
-              " note:</strong> " +
-              escapeHtml(ownNote) +
-              "</p>"
-            : "") +
-          otherStateNotes(otherNotes, state) +
-          sourceList(item.sources, tipsData.lastChecked) +
-          "</article>"
+          (ownNote ? '<p class="state-note">' + escapeHtml(ownNote) + "</p>" : "") +
+          otherStateNotes(item.stateNotes, state) +
+          "</div>" +
+          "</details>"
         );
       })
       .join("");
+    if (tipsAbout) {
+      tipsAbout.innerHTML = aboutPanel(
+        tipsData,
+        (tipsData.items || []).map(function (item) {
+          return item.sources;
+        })
+      );
+    }
   }
 
   function renderMistakes() {
     if (!mistakesRoot) return;
     const state = currentState();
-    renderIntro(mistakesIntro, mistakesData, state);
+    renderIntro(mistakesIntro, state, "Tap a card to see how to avoid it.");
 
     const overview = mistakesData.stateDifferences && mistakesData.stateDifferences[state];
     const overviewHtml = overview
-      ? '<article class="state-overview">' +
-        '<p class="guide-kicker">How ' +
-        escapeHtml(state) +
-        " marks the test</p>" +
-        "<h2>" +
+      ? '<details class="state-overview">' +
+        "<summary>" +
+        '<span class="card-icon" aria-hidden="true">📍</span>' +
+        '<span class="card-copy">' +
+        '<span class="card-kicker">Your test</span>' +
+        "<strong>" +
         escapeHtml(overview.title) +
-        "</h2>" +
-        "<p>" +
+        "</strong>" +
+        "<span>" +
+        escapeHtml(overview.line || overview.body) +
+        "</span>" +
+        "</span>" +
+        "</summary>" +
+        '<div class="card-detail"><p>' +
         escapeHtml(overview.body) +
-        "</p>" +
-        sourceList(overview.sources, mistakesData.lastChecked) +
-        "</article>"
+        "</p></div>" +
+        "</details>"
       : "";
 
     const cards = (mistakesData.items || [])
       .map(function (item) {
         const labels = (item.labels && item.labels[state]) || [];
+        const label = primaryLabel(labels);
         const ownNote = item.stateNotes && item.stateNotes[state];
         const avoidExtra = item.avoidByState && item.avoidByState[state];
-        const labelHtml = labels.length
-          ? '<p class="mistake-labels">' +
-            labels
-              .map(function (label) {
-                return '<span class="mistake-label ' + labelClass(label) + '">' + escapeHtml(label) + "</span>";
-              })
-              .join("") +
-            "</p>"
-          : '<p class="mistake-labels"><span class="mistake-label label-note">Common mistake</span></p>';
-
         return (
           '<details class="mistake-card">' +
           "<summary>" +
-          labelHtml +
-          "<h2>" +
+          '<span class="card-icon" aria-hidden="true">' +
+          escapeHtml(item.icon || "!") +
+          "</span>" +
+          '<span class="card-copy">' +
+          (label ? '<span class="mistake-label ' + labelClass(label) + '">' + escapeHtml(label) + "</span>" : "") +
+          "<strong>" +
           escapeHtml(item.title) +
-          "</h2>" +
+          "</strong>" +
+          "<span>" +
+          escapeHtml(item.line || item.looksLike) +
+          "</span>" +
+          "</span>" +
+          "</summary>" +
+          '<div class="card-detail">' +
           "<p>" +
           escapeHtml(item.looksLike) +
           "</p>" +
-          '<span class="expand-hint">Tap to see how to avoid it</span>' +
-          "</summary>" +
-          '<div class="mistake-body">' +
           "<h3>How to avoid it</h3>" +
           "<p>" +
           escapeHtml(item.avoid) +
           "</p>" +
           (avoidExtra ? "<p>" + escapeHtml(avoidExtra) + "</p>" : "") +
           (item.generalNote ? "<p>" + escapeHtml(item.generalNote) + "</p>" : "") +
-          (ownNote
-            ? '<p class="state-note"><strong>' +
-              escapeHtml(state) +
-              ":</strong> " +
-              escapeHtml(ownNote) +
-              "</p>"
-            : '<p class="state-note muted-note">The checked guides for this mistake do not list a special ' +
-              escapeHtml(stateName(state)) +
-              " marking rule. The general advice still applies. Check your current official test guide.</p>") +
+          (ownNote ? '<p class="state-note">' + escapeHtml(ownNote) + "</p>" : "") +
           otherStateNotes(item.stateNotes, state) +
-          sourceList(item.sources, mistakesData.lastChecked) +
           "</div>" +
           "</details>"
         );
@@ -208,6 +229,15 @@
       .join("");
 
     mistakesRoot.innerHTML = overviewHtml + cards;
+    if (mistakesAbout) {
+      const groups = (mistakesData.items || []).map(function (item) {
+        return item.sources;
+      });
+      Object.keys(mistakesData.stateDifferences || {}).forEach(function (code) {
+        groups.push(mistakesData.stateDifferences[code].sources);
+      });
+      mistakesAbout.innerHTML = aboutPanel(mistakesData, groups);
+    }
   }
 
   function renderAll() {

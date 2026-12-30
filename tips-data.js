@@ -8,6 +8,8 @@ window.LYSSY_TIPS = {
   items: [
     {
       title: "Do a practice run before the real test",
+      line: "Practise like it's the real test.",
+      icon: "🚗",
       body: "Ask your instructor or supervisor to give you directions like an examiner would. If it is safe, ask them to save tips until the end. Afterwards, write down what you need to work on and practise that next time.",
       states: "all",
       sources: [
@@ -18,6 +20,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Get to know the roads near your test centre",
+      line: "Drive the streets near your test centre.",
+      icon: "🗺️",
       body: "Do some supervised drives around the area where you will take your test. You will get used to the local intersections, roundabouts and speed signs. Do not rely on memorising a route.",
       states: "all",
       sources: [
@@ -28,6 +32,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Practise in all sorts of conditions",
+      line: "Try traffic, rain and night driving.",
+      icon: "🌧️",
       body: "Mix up your practice with busy traffic, rain, night driving and different types of roads. Quiet, familiar streets alone will not get you ready for everything that could happen on test day.",
       states: "all",
       sources: [
@@ -37,6 +43,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Make mirrors and head checks a habit",
+      line: "Mirrors first, then a head check.",
+      icon: "👀",
       body: "Check your mirrors before slowing down, turning or changing lanes. Do a quick head check of your blind spot before moving sideways. Mirrors can miss cars, bikes and motorbikes, and reversing cameras do not replace looking around yourself.",
       states: "all",
       sources: [
@@ -47,6 +55,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Look for people on foot when you turn",
+      line: "Look for people on foot when you turn.",
+      icon: "🚶",
       body: "Before turning at an intersection, check for pedestrians as well as other cars. It is easy to focus only on traffic, so practise looking along the footpaths and across the road you are turning into.",
       states: "all",
       sources: [
@@ -56,6 +66,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Learn the car you'll use for your test",
+      line: "Know the car you'll take to the test.",
+      icon: "🔑",
       body: "Practise in the same car you will take to your test. Make sure you can find its controls without hunting around.",
       states: "all",
       stateNotes: {
@@ -67,6 +79,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Practise your state's parking and turning tasks",
+      line: "Practise your park and turn tasks.",
+      icon: "🅿️",
       body: "Check your state's test guide and practise each parking, reversing and turning task it lists. Go slowly and keep looking around you instead of rushing to finish.",
       states: "all",
       sources: [
@@ -78,6 +92,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Sort out your car and paperwork early",
+      line: "Sort the car and paperwork early.",
+      icon: "📋",
       body: "The night before, check your licence and other required documents against your state's checklist. Check that the car is safe and registered. An unsafe car or missing paperwork can mean your test does not happen at all.",
       states: "all",
       sources: [
@@ -89,6 +105,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Arrive early and ask your questions first",
+      line: "Arrive early. Ask questions first.",
+      icon: "⏰",
       body: "Give yourself plenty of time so you are not rushing or stressing about being late. Ask the examiner anything you are unsure about before the test starts, because they cannot coach you through your driving.",
       states: "all",
       sources: [
@@ -99,6 +117,8 @@ window.LYSSY_TIPS = {
     },
     {
       title: "Take a breath and move on from small mistakes",
+      line: "Breathe. Move on from small mistakes.",
+      icon: "😮‍💨",
       body: "Only take your test when you feel ready to drive safely without your supervisor, even if your mates have already passed. If you feel nervous before starting, try a few slow breaths. If you make a small mistake during the test, refocus and keep driving safely.",
       states: "all",
       sources: [
