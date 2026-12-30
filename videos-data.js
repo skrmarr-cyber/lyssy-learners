@@ -1,6 +1,6 @@
 /* Video library for Lyssy Learners.
    Update this file when a video is added, removed, or re-checked.
-   lastChecked is shown on the Videos screen.
+   lastChecked is shown in the Videos About panel.
    Source list: research/videos.json on branch research/tips-mistakes. */
 window.LYSSY_VIDEOS_DATA = {
   lastChecked: "31 December 2026",

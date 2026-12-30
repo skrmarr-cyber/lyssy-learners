@@ -10,6 +10,13 @@
     NT: "Northern Territory",
     ACT: "Australian Capital Territory",
   };
+  const FILTERS = [
+    { id: "all", label: "All" },
+    { id: "Real test fails", label: "Fails" },
+    { id: "Examiner explains", label: "Explained" },
+    { id: "Mock test with instructor", label: "Mock tests" },
+    { id: "Official guide", label: "Official" },
+  ];
   const data = window.LYSSY_VIDEOS_DATA || {
     lastChecked: "",
     unofficialNote: "",
@@ -26,6 +33,8 @@
   const creatorNote = document.getElementById("videos-creator-note");
   const unofficialNote = document.getElementById("videos-unofficial-note");
   const offlineBanner = document.getElementById("videos-offline");
+  const aboutBtn = document.getElementById("videos-about-btn");
+  const aboutPanel = document.getElementById("videos-about-panel");
   const stateSelect = document.getElementById("state-select");
 
   if (!screen || !list || !filters) {
@@ -34,6 +43,7 @@
 
   let activeCategory = "all";
   let playingId = null;
+  let openDetailsId = null;
 
   function escapeHtml(value) {
     return String(value || "")
@@ -70,44 +80,27 @@
 
   function locationTag(video) {
     if (isUk(video)) {
-      return "UK — United Kingdom";
+      return "UK";
     }
-    if (video.state && STATE_NAMES[video.state]) {
-      return video.state + " — " + STATE_NAMES[video.state];
+    if (video.state) {
+      return video.state;
     }
-    if (video.location) {
-      return video.location.replace("Australia — ", "AU — ");
-    }
-    return "AU — Australia";
+    return "AU";
   }
 
-  function kindLabel(video) {
+  function extraLabels(video) {
+    const labels = [];
     if (isRecreation(video)) {
-      return "Re-creation, not a real test";
+      labels.push({ text: "Re-creation", kind: "caution" });
+    } else if (isMock(video)) {
+      labels.push({ text: "Mock test", kind: "caution" });
+    } else if (isUnconfirmedReal(video)) {
+      labels.push({ text: "Not confirmed real", kind: "caution" });
     }
-    if (isMock(video)) {
-      return "Mock test, not a real test";
+    if (isUk(video)) {
+      labels.push({ text: "Rules differ", kind: "uk" });
     }
-    if (isUnconfirmedReal(video)) {
-      return "Driving school example, not confirmed as a real test";
-    }
-    if (video.category === "Real test fails") {
-      return "Real test footage";
-    }
-    if (video.category === "Official guide") {
-      return "Official guide";
-    }
-    return "Instructor explanation";
-  }
-
-  function kindClass(video) {
-    if (isRecreation(video) || isMock(video) || isUnconfirmedReal(video)) {
-      return "videos-kind videos-kind-caution";
-    }
-    if (video.category === "Real test fails") {
-      return "videos-kind videos-kind-real";
-    }
-    return "videos-kind";
+    return labels;
   }
 
   function sortVideos(videos, state) {
@@ -155,7 +148,7 @@
   function playerHtml(video) {
     if (playingId !== video.id) {
       const thumb = isOffline()
-        ? '<div class="videos-thumb-fallback">Thumbnail needs the internet</div>'
+        ? '<div class="videos-thumb-fallback">Needs internet</div>'
         : '<img class="videos-thumb" src="' +
           escapeHtml(thumbnailUrl(video)) +
           '" alt="" width="480" height="360" loading="lazy" decoding="async">';
@@ -164,9 +157,16 @@
         video.id +
         '">' +
         thumb +
-        '<button type="button" class="videos-play" data-play="' +
-        video.id +
-        '">Play video</button>' +
+        '<span class="videos-length">' +
+        escapeHtml(video.length) +
+        "</span>" +
+        (isOffline()
+          ? ""
+          : '<button type="button" class="videos-play" data-play="' +
+            video.id +
+            '" aria-label="Play ' +
+            escapeHtml(video.title) +
+            '">Play</button>') +
         "</div>"
       );
     }
@@ -176,7 +176,7 @@
         '<div class="videos-player videos-player-offline" data-player="' +
         video.id +
         '">' +
-        '<p class="videos-offline-card">You are offline, so this video cannot play here. Connect to the internet, then tap Play video again. You can still read the title and summary.</p>' +
+        '<p class="videos-offline-card">You’re offline. Connect, then tap Play again.</p>' +
         "</div>"
       );
     }
@@ -195,8 +195,20 @@
   }
 
   function cardHtml(video) {
+    const labels = extraLabels(video)
+      .map(function (label) {
+        return (
+          '<span class="videos-mini videos-mini-' +
+          label.kind +
+          '">' +
+          escapeHtml(label.text) +
+          "</span>"
+        );
+      })
+      .join("");
+    const detailsOpen = openDetailsId === video.id;
     const ukNote = isUk(video)
-      ? '<p class="videos-uk-note">This video is from the UK. Road rules and test marking differ from Australia, so use it as a general example and check your own state or territory rules.</p>'
+      ? '<p class="videos-uk-note">UK video. Rules and test marking differ from Australia.</p>'
       : "";
     const extraNote = video.notes
       ? '<p class="videos-extra-note">' + escapeHtml(video.notes) + "</p>"
@@ -206,58 +218,70 @@
       video.id +
       '">' +
       playerHtml(video) +
-      '<div class="videos-tags">' +
-      '<span class="videos-tag videos-tag-place' +
+      '<div class="videos-body">' +
+      '<div class="videos-row">' +
+      '<span class="videos-tag' +
       (isUk(video) ? " videos-tag-uk" : "") +
       '">' +
       escapeHtml(locationTag(video)) +
       "</span>" +
-      '<span class="' +
-      kindClass(video) +
-      '">' +
-      escapeHtml(kindLabel(video)) +
-      "</span>" +
-      (kindLabel(video) === video.category
-        ? ""
-        : '<span class="videos-tag">' + escapeHtml(video.category) + "</span>") +
+      labels +
       "</div>" +
       "<h2>" +
       escapeHtml(video.title) +
       "</h2>" +
-      '<p class="videos-meta">' +
-      escapeHtml(video.channel) +
-      " · " +
-      escapeHtml(video.length) +
-      "</p>" +
+      '<button type="button" class="videos-more" data-more="' +
+      video.id +
+      '" aria-expanded="' +
+      (detailsOpen ? "true" : "false") +
+      '">' +
+      (detailsOpen ? "Less" : "More") +
+      "</button>" +
+      '<div class="videos-details"' +
+      (detailsOpen ? "" : " hidden") +
+      ">" +
       '<p class="videos-summary">' +
       escapeHtml(video.summary) +
+      "</p>" +
+      '<p class="videos-meta">' +
+      escapeHtml(video.channel) +
       "</p>" +
       ukNote +
       extraNote +
       '<a class="videos-open" href="' +
       escapeHtml(video.url) +
       '" target="_blank" rel="noopener noreferrer">Open in YouTube</a>' +
+      "</div>" +
+      "</div>" +
       "</article>"
     );
   }
 
   function renderFilters() {
-    const cats = ["all"].concat(data.categories || []);
-    filters.innerHTML = cats
-      .map(function (cat) {
-        const label = cat === "all" ? "All videos" : cat;
-        const pressed = activeCategory === cat ? "true" : "false";
-        return (
-          '<button type="button" class="videos-filter" data-category="' +
-          escapeHtml(cat) +
-          '" aria-pressed="' +
-          pressed +
-          '">' +
-          escapeHtml(label) +
-          "</button>"
-        );
-      })
-      .join("");
+    filters.innerHTML = FILTERS.map(function (filter) {
+      const pressed = activeCategory === filter.id ? "true" : "false";
+      return (
+        '<button type="button" class="videos-filter" data-category="' +
+        escapeHtml(filter.id) +
+        '" aria-pressed="' +
+        pressed +
+        '">' +
+        escapeHtml(filter.label) +
+        "</button>"
+      );
+    }).join("");
+  }
+
+  function renderAbout() {
+    if (checked) {
+      checked.textContent = "Last checked: " + (data.lastChecked || "unknown");
+    }
+    if (creatorNote) {
+      creatorNote.textContent = data.creatorNote || "";
+    }
+    if (unofficialNote) {
+      unofficialNote.textContent = data.unofficialNote || "";
+    }
   }
 
   function render() {
@@ -268,27 +292,11 @@
       return video.state === state;
     }).length;
 
-    if (checked) {
-      checked.textContent = "Last checked: " + (data.lastChecked || "unknown");
-    }
-    if (creatorNote) {
-      creatorNote.textContent = data.creatorNote || "";
-    }
-    if (unofficialNote) {
-      unofficialNote.textContent = data.unofficialNote || "";
-    }
+    renderAbout();
     if (lede) {
-      if (localCount === 0) {
-        lede.textContent =
-          "There are no " +
-          stateName +
-          "-specific videos in this library yet. Australian videos are shown first, then UK videos.";
-      } else {
-        lede.textContent =
-          "Showing " +
-          stateName +
-          " videos first, because that is the state or territory picked on the home screen. Mock tests and re-creations are labelled so they are not mistaken for real tests.";
-      }
+      lede.textContent = localCount
+        ? stateName + " first"
+        : "No " + stateName + " clips yet · Australia first";
     }
     if (offlineBanner) {
       offlineBanner.hidden = !isOffline();
@@ -297,7 +305,7 @@
     renderFilters();
 
     if (!videos.length) {
-      list.innerHTML = '<p class="videos-empty">No videos in this category yet.</p>';
+      list.innerHTML = '<p class="videos-empty">No videos here yet.</p>';
       return;
     }
 
@@ -308,7 +316,7 @@
         const fallback = document.createElement("div");
         fallback.className = "videos-thumb-fallback";
         fallback.setAttribute("aria-hidden", "true");
-        fallback.textContent = "Thumbnail unavailable";
+        fallback.textContent = "No thumbnail";
         img.replaceWith(fallback);
       });
     });
@@ -330,20 +338,42 @@
     }
     activeCategory = button.getAttribute("data-category") || "all";
     playingId = null;
+    openDetailsId = null;
     render();
   });
 
   list.addEventListener("click", function (event) {
-    const button = event.target.closest("[data-play]");
-    if (!button) {
+    const play = event.target.closest("[data-play]");
+    if (play) {
+      playVideo(Number(play.getAttribute("data-play")));
       return;
     }
-    playVideo(Number(button.getAttribute("data-play")));
+    const offlinePlayer = event.target.closest(".videos-player");
+    if (offlinePlayer && isOffline()) {
+      playVideo(Number(offlinePlayer.getAttribute("data-player")));
+      return;
+    }
+    const more = event.target.closest("[data-more]");
+    if (!more) {
+      return;
+    }
+    const id = Number(more.getAttribute("data-more"));
+    openDetailsId = openDetailsId === id ? null : id;
+    render();
   });
+
+  if (aboutBtn && aboutPanel) {
+    aboutBtn.addEventListener("click", function () {
+      const open = aboutPanel.hidden;
+      aboutPanel.hidden = !open;
+      aboutBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
 
   if (stateSelect) {
     stateSelect.addEventListener("change", function () {
       playingId = null;
+      openDetailsId = null;
       render();
     });
   }

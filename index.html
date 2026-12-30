@@ -164,21 +164,23 @@
 
       <section class="screen videos-screen" id="screen-videos" data-screen="videos" hidden aria-labelledby="videos-title">
         <button type="button" class="back-btn" data-back>Back home</button>
-        <div class="videos-intro">
-          <p class="placeholder-kicker">Watch before you drive</p>
+        <div class="videos-head">
           <h1 id="videos-title">Videos</h1>
-          <p class="videos-lede" id="videos-lede">Short clips for Australian learner drivers. Your chosen state is shown first.</p>
-          <p class="videos-checked" id="videos-checked"></p>
+          <p class="videos-lede" id="videos-lede">Queensland first</p>
         </div>
         <div class="videos-offline" id="videos-offline" hidden>
-          <p>You are offline. Video players need the internet, so they stay closed until you reconnect. Titles and summaries still work.</p>
+          <p>You’re offline. Players stay closed until you reconnect.</p>
         </div>
-        <div class="videos-filters" id="videos-filters" role="toolbar" aria-label="Filter videos by category"></div>
+        <div class="videos-filters" id="videos-filters" role="toolbar" aria-label="Filter videos"></div>
         <div class="videos-list" id="videos-list"></div>
         <div class="videos-footer">
-          <p class="videos-note">Tap Play video to load a privacy-friendly YouTube player. Nothing plays until you tap. YouTube may still show ads.</p>
-          <p class="videos-note" id="videos-creator-note"></p>
-          <p class="videos-note" id="videos-unofficial-note"></p>
+          <button type="button" class="videos-about-btn" id="videos-about-btn" aria-expanded="false" aria-controls="videos-about-panel">About</button>
+          <div class="videos-about-panel" id="videos-about-panel" hidden>
+            <p id="videos-checked"></p>
+            <p id="videos-creator-note"></p>
+            <p id="videos-unofficial-note"></p>
+            <p>Tap Play to load a privacy-friendly YouTube player. YouTube may still show ads.</p>
+          </div>
         </div>
       </section>
 
