@@ -142,6 +142,31 @@
           linkButton(item.play, "Google Play", "play"),
           linkButton(item.appStore, "App Store", "store"),
         ].join("");
+        const carry = item.carryTitle
+          ? '<div class="apps-carry">' +
+            '<p class="apps-carry-title">' +
+            escapeHtml(item.carryTitle) +
+            "</p>" +
+            "<p>" +
+            escapeHtml(item.carryAnswer) +
+            "</p>" +
+            (item.carryTips ? "<p>" + escapeHtml(item.carryTips) + "</p>" : "") +
+            (item.carrySource
+              ? '<p class="apps-source">Carry rule source: <a href="' +
+                escapeHtml(item.carrySource) +
+                '" target="_blank" rel="noopener noreferrer">' +
+                escapeHtml(item.carrySource) +
+                "</a></p>"
+              : "") +
+            (item.carryExtraSource
+              ? '<p class="apps-source">Also: <a href="' +
+                escapeHtml(item.carryExtraSource) +
+                '" target="_blank" rel="noopener noreferrer">' +
+                escapeHtml(item.carryExtraSource) +
+                "</a></p>"
+              : "") +
+            "</div>"
+          : "";
         return (
           '<article class="apps-card">' +
           '<p class="apps-kind">' +
@@ -153,6 +178,7 @@
           "<p>" +
           escapeHtml(item.summary) +
           "</p>" +
+          carry +
           '<div class="apps-links">' +
           buttons +
           "</div>" +

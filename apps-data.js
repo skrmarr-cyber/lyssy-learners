@@ -14,11 +14,19 @@ window.LYSSY_APPS_DATA = {
           kind: "Digital licence",
           name: "Service Queensland app",
           summary:
-            "This is the official Queensland app for a digital driver licence, including a learner licence. It used to be called the Digital Licence app.",
+            "This is the official Queensland app for a digital driver licence, including a learner licence. It used to be called the Digital Licence app. Your learner licence can show in the app straight away.",
           source: "https://www.qld.gov.au/servicequeensland/app",
           page: "https://www.qld.gov.au/servicequeensland/app",
           play: "https://play.google.com/store/apps/details?id=au.gov.qld.tmr.mdl.app",
           appStore: "https://apps.apple.com/au/app/service-queensland-app/id6456264316",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer:
+            "No. In Queensland you can carry your plastic card or the Service Queensland app. Official learner rules say: carry your learner licence (physical card or Service Queensland app).",
+          carryTips:
+            "Don't touch your phone while driving. Only open the app when a police officer asks and you are safely stopped. Keep your phone charged. Carry your card when driving interstate, as a backup.",
+          carrySource: "https://www.qld.gov.au/transport/licensing/getting/rules",
+          carryExtraSource:
+            "https://www.publications.qld.gov.au/dataset/technicalbulletins/resource/e22a1172-2c0a-4526-8553-c2a5d289f0d3",
         },
         {
           kind: "Logbook",
@@ -54,6 +62,14 @@ window.LYSSY_APPS_DATA = {
           page: "https://www.service.nsw.gov.au/services/service-nsw-mobile-app",
           play: "https://play.google.com/store/apps/details?id=au.gov.nsw.service",
           appStore: "https://apps.apple.com/au/app/service-nsw/id577283433",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer:
+            "You still need your licence with you. After your learner card arrives, the digital licence can count: Service NSW says it has the same legal status as the plastic driver licence. They still recommend you carry the card as a backup.",
+          carryTips:
+            "Don't touch your phone while driving. In NSW it is illegal to access your Digital Driver Licence when driving, including when stationary, unless a police officer asks. Keep your phone charged. Carry your card when driving interstate, as a backup.",
+          carrySource:
+            "https://www.service.nsw.gov.au/nsw-digital-driver-licence/licence-holders-and-nsw-digital-driver-licence",
+          carryExtraSource: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/driver/learner",
         },
         {
           kind: "Logbook",
@@ -88,6 +104,15 @@ window.LYSSY_APPS_DATA = {
           page: "https://www.vicroads.vic.gov.au/licences/manage-your-licence/evidence-of-identity/digital-driver-licence",
           play: "https://play.google.com/store/apps/details?id=au.gov.vic.myvicroads",
           appStore: "https://apps.apple.com/au/app/myvicroads/id1664619141",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer:
+            "Learners must carry their learner permit, but a digital licence counts the same as the card. Transport Victoria says that from 3 April 2025 you don't have to carry your plastic card. You still must carry a valid licence if a condition requires it. Service Victoria recommends carrying the card anyway.",
+          carryTips:
+            "Don't touch your phone while driving. Learners must not use a phone at all while driving, even when stopped in traffic. Only open the app when you are parked and a police officer asks. Keep your phone charged. Carry your card when driving interstate, as a backup.",
+          carrySource:
+            "https://transport.vic.gov.au/road-and-active-transport/registration-and-licensing/licences/conditions-exemptions-other-licence-types-and-card-numbers/licence-conditions",
+          carryExtraSource:
+            "https://service.vic.gov.au/find-services/digital-wallet/digital-driver-licence/about-digital-driver-licences/where-to-use",
         },
         {
           kind: "Logbook",
@@ -121,6 +146,13 @@ window.LYSSY_APPS_DATA = {
           page: "https://www.sa.gov.au/mysagov/my-sagov-mobile-app",
           play: "https://play.google.com/store/apps/details?id=au.gov.sa.my",
           appStore: "https://apps.apple.com/au/app/mysagov/id1124301168",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer:
+            "You must carry your learner’s permit while driving, but it can be the card or the digital permit. Official SA rules say: carry your learner’s permit card or digital permit at all times when driving and show it to a police officer when asked.",
+          carryTips:
+            "Don't touch your phone while driving. Only show the digital permit when you are required to, such as when a police officer asks. Keep your phone charged. Carry your card as a backup, and when driving interstate.",
+          carrySource: "https://www.sa.gov.au/topics/driving-and-transport/licences/licence-details/licence-conditions",
+          carryExtraSource: "https://www.mylicence.sa.gov.au/my-car-licence/learners-stage",
         },
         {
           kind: "Logbook",
@@ -150,6 +182,9 @@ window.LYSSY_APPS_DATA = {
             "Western Australia does not have a digital driver licence yet. Keep your plastic learner’s permit with you. The official page says a digital licence is planned for 2027.",
           source: "https://transport.wa.gov.au/licensing/identity/digital-drivers-licence",
           page: "https://transport.wa.gov.au/licensing/identity/digital-drivers-licence",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer: "Yes. Carry your card. WA does not have a digital driver licence yet.",
+          carrySource: "https://transport.wa.gov.au/licensing/identity/digital-drivers-licence",
         },
         {
           kind: "Logbook",
@@ -183,6 +218,9 @@ window.LYSSY_APPS_DATA = {
             "Tasmania does not have a digital driver licence yet. Keep your plastic learner licence with you. The myServiceTas app is for renewals and licence details, not a digital licence.",
           source: "https://www.transport.tas.gov.au/licensing",
           page: "https://www.transport.tas.gov.au/licensing",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer: "Yes. Carry your card. Tasmania does not have a digital driver licence yet.",
+          carrySource: "https://www.transport.tas.gov.au/licensing",
         },
         {
           kind: "Logbook",
@@ -215,6 +253,10 @@ window.LYSSY_APPS_DATA = {
             "The NT is still developing a digital driver licence in the Territory Services app. Official pages say it is not ready to use yet, so keep your plastic learner licence with you.",
           source: "https://service.nt.gov.au/digital-driver-licence",
           page: "https://dli.nt.gov.au/projects/nt-digital-drivers-licence",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer:
+            "Yes. Carry your card. The NT digital driver licence law is in place, but official pages still say the app is not ready to use.",
+          carrySource: "https://service.nt.gov.au/digital-driver-licence/using",
         },
         {
           kind: "Logbook",
@@ -245,6 +287,9 @@ window.LYSSY_APPS_DATA = {
             "The ACT does not have a digital driver licence yet. Keep your plastic learner licence with you. The government is still planning and testing the idea.",
           source: "https://www.act.gov.au/open/digital-driver-licence-for-the-act",
           page: "https://www.act.gov.au/open/digital-driver-licence-for-the-act",
+          carryTitle: "Do I need to carry my card?",
+          carryAnswer: "Yes. Carry your card. The ACT does not have a digital driver licence yet.",
+          carrySource: "https://www.act.gov.au/open/digital-driver-licence-for-the-act",
         },
         {
           kind: "Logbook",

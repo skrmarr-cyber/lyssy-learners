@@ -1,4 +1,4 @@
-const CACHE = "lyssy-drive-v3";
+const CACHE = "lyssy-drive-v4";
 const ASSETS = [
   "./",
   "./index.html",

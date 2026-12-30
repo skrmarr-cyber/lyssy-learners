@@ -495,6 +495,24 @@ h2 {
   margin: 0 0 12px;
 }
 
+.apps-carry {
+  margin: 0 0 14px;
+  padding: 12px 12px 4px;
+  border-radius: 16px;
+  background: var(--chip);
+  border: 2px solid var(--accent-strong);
+}
+
+.apps-carry-title {
+  color: var(--accent-strong);
+  font-weight: 800;
+  font-size: 1.02rem;
+}
+
+.apps-carry p:last-child {
+  margin-bottom: 10px;
+}
+
 .apps-links {
   display: grid;
   gap: 8px;
